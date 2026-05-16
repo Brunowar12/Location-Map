@@ -1,0 +1,11 @@
+django >= 4.2
+djangorestframework >= 3.15
+psycopg2-binary
+django-redis
+celery
+django-cors-headers
+django-filter
+drf-spectacular
+pandas
+Pillow
+python-decouple
